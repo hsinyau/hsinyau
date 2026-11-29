@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-11-28 13:08:58
+                      2026-11-29 12:09:00
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -81,6 +81,12 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 <table>
 <tr>
   <td>
+    <a href="https://github.com/Afilmory/afilmory" target="_blank" rel="noopener noreferrer">afilmory</a>
+  </td>
+  <td>Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.</td>
+</tr>
+<tr>
+  <td>
     <a href="https://github.com/AdityaKodez/trazo" target="_blank" rel="noopener noreferrer">trazo</a>
   </td>
   <td>Hand-drawn crayon sticker SVGs for React and the web.</td>
@@ -108,12 +114,6 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
     <a href="https://github.com/GoogleChrome/modern-web-guidance" target="_blank" rel="noopener noreferrer">modern-web-guidance</a>
   </td>
   <td>Keep your coding agent up to date with the latest web best practices</td>
-</tr>
-<tr>
-  <td>
-    <a href="https://github.com/pengchujin/aerial-tv" target="_blank" rel="noopener noreferrer">aerial-tv</a>
-  </td>
-  <td>给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.</td>
 </tr>
 </table>
 
