@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-11-29 12:09:00
+                      2026-11-30 12:42:59
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -81,6 +81,12 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 <table>
 <tr>
   <td>
+    <a href="https://github.com/malinkang/weread2notion" target="_blank" rel="noopener noreferrer">weread2notion</a>
+  </td>
+  <td>将微信读书划线同步到Notion</td>
+</tr>
+<tr>
+  <td>
     <a href="https://github.com/Afilmory/afilmory" target="_blank" rel="noopener noreferrer">afilmory</a>
   </td>
   <td>Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.</td>
@@ -108,12 +114,6 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
     <a href="https://github.com/op7418/Humanizer-zh" target="_blank" rel="noopener noreferrer">Humanizer-zh</a>
   </td>
   <td>Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。</td>
-</tr>
-<tr>
-  <td>
-    <a href="https://github.com/GoogleChrome/modern-web-guidance" target="_blank" rel="noopener noreferrer">modern-web-guidance</a>
-  </td>
-  <td>Keep your coding agent up to date with the latest web best practices</td>
 </tr>
 </table>
 
