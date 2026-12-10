@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-12-09 16:09:05
+                      2026-12-10 19:44:08
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -81,6 +81,18 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 <table>
 <tr>
   <td>
+    <a href="https://github.com/Misakago/langcore-live2d-studio" target="_blank" rel="noopener noreferrer">langcore-live2d-studio</a>
+  </td>
+  <td>Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)</td>
+</tr>
+<tr>
+  <td>
+    <a href="https://github.com/Jaciezyt/bot-avatar" target="_blank" rel="noopener noreferrer">bot-avatar</a>
+  </td>
+  <td>A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)</td>
+</tr>
+<tr>
+  <td>
     <a href="https://github.com/malinkang/weread2notion" target="_blank" rel="noopener noreferrer">weread2notion</a>
   </td>
   <td>将微信读书划线同步到Notion</td>
@@ -102,18 +114,6 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
     <a href="https://github.com/finktheartist/sakuga-vfx" target="_blank" rel="noopener noreferrer">sakuga-vfx</a>
   </td>
   <td>Twelve ordinary UI controls that react like anime. One file each, no dependencies.</td>
-</tr>
-<tr>
-  <td>
-    <a href="https://github.com/experientiallabs/experiential" target="_blank" rel="noopener noreferrer">experiential</a>
-  </td>
-  <td>Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.</td>
-</tr>
-<tr>
-  <td>
-    <a href="https://github.com/op7418/Humanizer-zh" target="_blank" rel="noopener noreferrer">Humanizer-zh</a>
-  </td>
-  <td>Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。</td>
 </tr>
 </table>
 
