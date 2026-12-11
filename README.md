@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-12-10 19:44:08
+                      2026-12-11 20:27:57
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -113,7 +113,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
   <td>
     <a href="https://github.com/finktheartist/sakuga-vfx" target="_blank" rel="noopener noreferrer">sakuga-vfx</a>
   </td>
-  <td>Twelve ordinary UI controls that react like anime. One file each, no dependencies.</td>
+  <td>Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.</td>
 </tr>
 </table>
 
