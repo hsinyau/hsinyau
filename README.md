@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-12-13 18:27:12
+                      2026-12-14 19:11:46
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -83,7 +83,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
   <td>
     <a href="https://github.com/Misakago/langcore-live2d-studio" target="_blank" rel="noopener noreferrer">langcore-live2d-studio</a>
   </td>
-  <td>Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)</td>
+  <td>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</td>
 </tr>
 <tr>
   <td>
