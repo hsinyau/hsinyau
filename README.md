@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-12-22 12:33:11
+                      2026-12-23 11:46:49
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -81,6 +81,12 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 <table>
 <tr>
   <td>
+    <a href="https://github.com/joeseesun/sip" target="_blank" rel="noopener noreferrer">sip</a>
+  </td>
+  <td>Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.</td>
+</tr>
+<tr>
+  <td>
     <a href="https://github.com/Misakago/langcore-live2d-studio" target="_blank" rel="noopener noreferrer">langcore-live2d-studio</a>
   </td>
   <td>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</td>
@@ -108,12 +114,6 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
     <a href="https://github.com/AdityaKodez/trazo" target="_blank" rel="noopener noreferrer">trazo</a>
   </td>
   <td>Hand-drawn crayon sticker SVGs for React and the web.</td>
-</tr>
-<tr>
-  <td>
-    <a href="https://github.com/finktheartist/sakuga-vfx" target="_blank" rel="noopener noreferrer">sakuga-vfx</a>
-  </td>
-  <td>Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.</td>
 </tr>
 </table>
 
