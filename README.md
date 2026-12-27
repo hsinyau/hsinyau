@@ -31,7 +31,7 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 └───────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────Update At──────────────────────────────┐
-                      2026-12-26 11:32:28
+                      2026-12-27 11:00:20
 └───────────────────────────────────────────────────────────────────┘
 ```
 
@@ -81,6 +81,12 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
 <table>
 <tr>
   <td>
+    <a href="https://github.com/yetone/alma" target="_blank" rel="noopener noreferrer">alma</a>
+  </td>
+  <td>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android</td>
+</tr>
+<tr>
+  <td>
     <a href="https://github.com/joeseesun/sip" target="_blank" rel="noopener noreferrer">sip</a>
   </td>
   <td>Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 | A native macOS reader for RSS, ebooks and podcasts with bilingual transcripts and AI assistance.</td>
@@ -108,12 +114,6 @@ CSS        32 mins        ▋░░░░░░░░░░░░░░░░░
     <a href="https://github.com/Afilmory/afilmory" target="_blank" rel="noopener noreferrer">afilmory</a>
   </td>
   <td>Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.</td>
-</tr>
-<tr>
-  <td>
-    <a href="https://github.com/AdityaKodez/trazo" target="_blank" rel="noopener noreferrer">trazo</a>
-  </td>
-  <td>Hand-drawn crayon sticker SVGs for React and the web.</td>
 </tr>
 </table>
 
